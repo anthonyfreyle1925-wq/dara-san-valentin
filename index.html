@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dara 💖</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ff4e8a,#ff9a9e);
+  color:white;
+}
+.card{
+  background: rgba(255,255,255,0.15);
+  padding:40px;
+  border-radius:20px;
+  backdrop-filter: blur(10px);
+}
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  font-size:18px;
+  background:white;
+  color:#ff4e8a;
+}
+.hidden{
+  display:none;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>Dara Alban 💕</h1>
+<p>Desde aquel 10 de febrero en Perú…</p>
+<p>El día que aceptaste ser mi novia, cambiaste mi mundo.</p>
+
+<button onclick="mostrar()">Abrir invitación 💌</button>
+
+<div id="mensaje" class="hidden">
+<p>Mi amor…</p>
+<p>¿Aceptas ser mi cita este San Valentín<br>
+y seguir escribiendo nuestra historia juntos?</p>
+<p>Te amo infinito ❤️</p>
+</div>
+</div>
+
+<script>
+function mostrar(){
+document.getElementById("mensaje").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
